@@ -1,0 +1,45 @@
+# exclude SafeMath when calculating test coverage
+reports:
+  exclude_contracts:
+    - SafeMath
+dependencies:
+  - alphachainio/chainlink-contracts@1.1.2
+compiler:
+  solc:
+    remappings:
+      - '@chainlink=alphachainio/chainlink-contracts@1.1.2'
+# automatically fetch contract sources from Etherscan
+autofetch_sources: True
+# set a custom mnemonic for the development network
+networks:
+  default: development
+  kovan:
+    vrf_coordinator: '0x2b05861b80e60e53f0731422c634658a1e4f1380'
+    link_token: '0xbcbe99396371a932c23e8da72ee14fd96ce27458'
+    keyhash: '0xda420ef3d911f86390e5dd1115421b383c42385a5f3a4c764780ee5949f60326'
+    fee: 100000000000000000
+    oracle: '0xf7b33c021dc95fbdcfde6185e5158b50b24b3378'
+    jobId: 'a450328c10b77e277f5a66d310ffd2d0'
+    eth_usd_price_feed: '0xe64b1a5ae80c3f6797852730b27c829b6ca33e1f'
+  rinkeby:
+    vrf_coordinator: '0x04f57a073163e3121c29403892cc7e4f14665f7a'
+    link_token: '0x40d7c46619d8168b78b599ab2b5c8c419d10b0fc'
+    keyhash: '0x33dd9fa28b9b824a6d236ee2e8fdb2d3c3c89dd79e8934b079b1a5e20f503c7e'
+    fee: 100000000000000000
+    oracle: '0x927c2379166825f28cd2e532118febd3bb875eb9'
+    jobId: '789b830af8e7f1572087150783170640'
+    eth_usd_price_feed: '0xb1a7d835a46ce815937446d76322b5dbb25a5f5d'
+  mumbai:
+    eth_usd_price_feed: '0x171f37653f2b58e0dad10606e3864f45ce7ababd'
+  binance:
+    # link_token: ??
+    eth_usd_price_feed: '0xcc6d2c74a0ea98a0abbeb44ae7e3a6bb131f7601'
+  binance-fork:
+    eth_usd_price_feed: '0xcc6d2c74a0ea98a0abbeb44ae7e3a6bb131f7601'
+  mainnet-fork:
+    eth_usd_price_feed: '0x5d62e9518bc50aa17060b8281f876b5216d8c00f'
+  matic-fork:
+    eth_usd_price_feed: '0x992508fe5a116e8c6c43c1fc9c05cf28fe05ba34'
+wallets:
+  from_key: PRIVATE_KEY
+  # could also do from_mnemonic, and you'd have to change the accounts.add to accounts.from_mnemonic
