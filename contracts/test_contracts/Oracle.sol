@@ -15,6 +15,7 @@ contract Oracle is ChainlinkRequestInterface, OracleInterface, Ownable {
   using SafeMath for uint256;
 
   uint256 public payment = 0;
+
   address public callbackAddress;
   bytes4 public callbackFunctionId;
   uint256 public exp_time;
