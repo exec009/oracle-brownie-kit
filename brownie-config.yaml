@@ -32,7 +32,7 @@ networks:
   mumbai:
     eth_usd_price_feed: '0x171f37653f2b58e0dad10606e3864f45ce7ababd'
   binance:
-    # link_token: ??
+    # link_token: not available on all BSC oracle deployments
     eth_usd_price_feed: '0xcc6d2c74a0ea98a0abbeb44ae7e3a6bb131f7601'
   binance-fork:
     eth_usd_price_feed: '0xcc6d2c74a0ea98a0abbeb44ae7e3a6bb131f7601'
