@@ -38,6 +38,8 @@ networks:
     eth_usd_price_feed: '0xcc6d2c74a0ea98a0abbeb44ae7e3a6bb131f7601'
   mainnet-fork:
     eth_usd_price_feed: '0x5d62e9518bc50aa17060b8281f876b5216d8c00f'
+  matic:
+    eth_usd_price_feed: '0x992508fe5a116e8c6c43c1fc9c05cf28fe05ba34'
   matic-fork:
     eth_usd_price_feed: '0x992508fe5a116e8c6c43c1fc9c05cf28fe05ba34'
 wallets:
