@@ -97,7 +97,7 @@ Run tests on a testnet (Kovan or Rinkeby are supported):
 brownie test --network kovan
 ```
 
-Tests use mock contracts for local development and connect to real oracle infrastructure when running on testnets. The `tests/test_unnecessary` directory contains in-depth tests for oracle contract internals.
+Tests use mock contracts for local development and connect to live oracle infrastructure when running on testnets. The `tests/test_unnecessary` directory contains in-depth tests for oracle contract internals.
 
 ## Adding Networks
 
